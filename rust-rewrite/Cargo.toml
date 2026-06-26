@@ -1,0 +1,3 @@
+[workspace]
+members = ["thr10", "thr10-cli"]
+resolver = "2"

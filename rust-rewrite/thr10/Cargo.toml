@@ -1,0 +1,12 @@
+[package]
+name = "thr10"
+version = "0.1.0"
+edition = "2021"
+description = "Library for controlling Yamaha THR10 guitar amps via MIDI SysEx"
+license = "AGPL-3.0"
+
+[dependencies]
+thiserror = "1"
+midir = "0.10"
+
+[dev-dependencies]
